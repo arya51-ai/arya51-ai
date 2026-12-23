@@ -2,7 +2,7 @@
 
 Software and operations. I build small systems from scratch, and I use SQL, Python, and TypeScript to check the numbers behind them.
 
-Authorized to work in the United States. Based in Espanola, Ontario. Relocating to Ohio in March 2027. Open to remote work.
+Authorized to work in the United States. Open to remote work.
 
 ## Start here
 
